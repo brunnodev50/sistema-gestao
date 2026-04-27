@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Sistema Mobile",
+    "slug": "sistema-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.sistema.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.sistema.mobile"
+    }
+  }
+}

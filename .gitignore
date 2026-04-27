@@ -1,0 +1,30 @@
+# Arquivos compilados Java
+out/
+
+# Banco de dados local (não versionar dados)
+sistema.db
+*.db
+*.sqlite
+
+# Credenciais de e-mail (NUNCA versionar!)
+email.properties
+
+# Dependências Node.js (mobile)
+mobile/node_modules/
+mobile/.expo/
+mobile/.expo-shared/
+mobile/dist/
+mobile/.metro-bundler/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.iml
